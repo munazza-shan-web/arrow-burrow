@@ -1,0 +1,5 @@
+# Use forward slashes in the Windows path.
+storeFile=C:/path/to/publisher-release.jks
+storePassword=
+keyAlias=
+keyPassword=
